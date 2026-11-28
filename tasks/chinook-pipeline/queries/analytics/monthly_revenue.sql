@@ -1,3 +1,3 @@
 -- How much did we earn each month, from how many invoices, and how did each month change compared with the month before, in %?
--- Reads sales.parquet.
+-- Reads results/raw/sales.parquet.
 -- TODO

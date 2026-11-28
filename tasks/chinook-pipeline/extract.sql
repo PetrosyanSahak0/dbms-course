@@ -1,3 +1,0 @@
--- Step 1 (PostgreSQL): one row per invoice line, filtered by
--- %(start)s, %(end)s and %(countries)s.
--- TODO

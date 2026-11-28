@@ -1,0 +1,4 @@
+-- Step 1 (PostgreSQL): one row per invoice line.
+-- Filter with the placeholders %(start)s, %(end)s and %(countries)s:
+-- main.py passes their values separately (query parameters).
+-- TODO

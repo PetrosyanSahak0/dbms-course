@@ -1,3 +1,3 @@
 -- Which are the 3 best-earning artists in each genre? If artists earn exactly the same, don't drop any of them.
--- Reads sales.parquet.
+-- Reads results/raw/sales.parquet.
 -- TODO

@@ -1,3 +1,3 @@
 -- How much revenue does each country bring, and what share of the total is that, in %? Biggest first.
--- Reads sales.parquet.
+-- Reads results/raw/sales.parquet.
 -- TODO

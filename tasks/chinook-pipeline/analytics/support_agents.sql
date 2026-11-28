@@ -1,0 +1,3 @@
+-- For each support agent: how many customers bought something, and how much revenue did they bring? Best agent first.
+-- Reads sales.parquet.
+-- TODO
